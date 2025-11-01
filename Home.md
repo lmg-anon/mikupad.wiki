@@ -1,6 +1,6 @@
 # Welcome to the Mikupad Wiki!
 
-Mikupad is a minimalist, powerful, browser-based frontend for interacting with large language models (LLMs). It runs entirely in your browser and connects directly to your local or remote LLM backend—no middleman server required.
+Mikupad is a minimalist, powerful, browser-based frontend for interacting with large language models (LLMs). It runs entirely in your browser and connects directly to your local or remote LLM backend, no middleman server required!
 
 # I like middleman servers. What now?
 
