@@ -1,5 +1,3 @@
-# The Main Interface
-
 The mikupad interface is designed to be simple and direct.
 
 ### Prompt Area
