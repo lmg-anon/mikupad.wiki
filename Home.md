@@ -10,4 +10,4 @@ This server offers the added benefit of storing all your data locally, so you do
 
 # Other interesting pages?
 
-Check [Getting Started](https://github.com/lmg-anon/mikupad/wiki/Getting-Started:-Connecting-to-a-Backend) for a brief explanation on how to get started with Mikupad. You can find more pages in the right sidebar.
+Check [Getting Started](https://github.com/lmg-anon/mikupad/wiki/Connecting-to-a-Backend) for a brief explanation on how to get started with Mikupad. You can find more pages in the right sidebar.
